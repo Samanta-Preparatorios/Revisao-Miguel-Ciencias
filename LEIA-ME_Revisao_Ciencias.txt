@@ -1,0 +1,10 @@
+REVISÃO INTERATIVA DE CIÊNCIAS — 7º ANO
+Curso Preparatório Professora Samanta
+
+Como abrir:
+1. Extraia o conteúdo deste arquivo ZIP.
+2. Abra o arquivo Revisao_Ciencias_Microrganismos_7ano_Professora_Samanta.html em um navegador atualizado (Chrome, Edge, Firefox ou Safari).
+3. Acesse a seção “Questionário” pelo menu ou role a página até as 40 questões.
+4. Responda e clique em “Finalizar e corrigir” para liberar o resultado e o gabarito comentado.
+
+O HTML é autossuficiente: logo e imagens estão incorporadas e não é necessária conexão com a internet para utilizar as funções principais.
